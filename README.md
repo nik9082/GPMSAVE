@@ -1,13 +1,13 @@
 # GPMSAVE
 
-![Platform](https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white)
+![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE?logo=powershell&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/зависимости-нет-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 **Аварийная горячая клавиша для GTA Online, которая помогает не потерять прогресс испытания «Гений преступного мира» (Criminal Mastermind).** Одним нажатием отключает сетевые адаптеры и мгновенно закрывает игру, чтобы смерть не успела записаться на сервер. Через заданное время интернет включается обратно сам.
 
-Работает **только на Windows 11** и использует **только встроенные средства системы** (PowerShell, `netsh`, Планировщик заданий). Ничего скачивать и устанавливать дополнительно не нужно.
+Работает на **Windows 10 и Windows 11** и использует **только встроенные средства системы** (PowerShell, `netsh`, Планировщик заданий). Ничего скачивать и устанавливать дополнительно не нужно.
 
 ## Зачем это нужно
 
@@ -38,7 +38,7 @@
 
 ## Требования
 
-- Windows 11
+- Windows 10 или Windows 11
 - Права администратора (нужны один раз при установке)
 - Активное сетевое подключение в момент установки (чтобы определить адаптеры)
 
@@ -133,3 +133,4 @@ src/
 ## Лицензия
 
 [MIT](LICENSE)
+```
